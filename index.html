@@ -11,6 +11,7 @@
   <meta property="og:url" content="https://inteligenta-relatiilor.vercel.app/" />
   <meta property="og:title" content="Inteligența Relațiilor — Dinamica Conexiunilor Mature" />
   <meta property="og:description" content="Prietenia, încrederea și intimitatea reală. Cum construim relații care ne ridică pe amândoi, fără jocuri de putere și fără epuizare tăcută." />
+  <meta property="og:image" content="https://inteligenta-relatiilor.vercel.app/images/hero-cover.webp" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -170,6 +171,34 @@
       font-size: 12.5px;
       font-weight: 600;
     }
+    .hero-cover-frame {
+      margin: 42px 0 0;
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      background: rgba(13, 9, 23, 0.72);
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.48);
+    }
+    .hero-cover-frame img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .hero-cover-cap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 6px 2px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+    .hero-cover-cap span:last-child { color: var(--em-2); }
 
     /* Sections */
     .sec { padding: 68px 0; border-top: 1px solid var(--border); }
@@ -382,6 +411,13 @@
           <span class="pill">Alianță în cuplu</span>
           <span class="pill">Auto-evaluare inclusă</span>
         </div>
+        <figure class="hero-cover-frame">
+          <img src="/images/hero-cover.webp" alt="Două poduri de piatră întâlnindu-se într-un pavilion luminat de felinar deasupra unui lac nocturn — simbolul alianței mature" width="1280" height="720" fetchpriority="high" />
+          <figcaption class="hero-cover-cap">
+            <span>PRIETENIE · ÎNCREDERE · INTIMITATE</span>
+            <span>COLECȚIA SURYA</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -508,6 +544,7 @@
   <footer>
     <div class="wrap-md">
       <div class="sibling-row">
+        <a href="https://surya.ro/aplicatii/" class="chip">Colecția Surya →</a>
         <a href="https://spatiul-deschis.vercel.app/" class="chip">Spațiul Deschis →</a>
         <a href="https://barbatul-ancora.vercel.app/" class="chip">The Anchor →</a>
         <a href="https://the-true-man.vercel.app/" class="chip">The True Man →</a>
