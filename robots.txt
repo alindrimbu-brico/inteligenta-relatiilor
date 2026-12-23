@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://inteligenta-relatiilor.vercel.app/sitemap.xml

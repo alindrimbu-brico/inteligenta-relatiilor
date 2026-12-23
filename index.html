@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inteligența Relațiilor — Dinamica Conexiunilor Mature</title>
+  <meta name="description" content="Ghid lucid despre prietenie, încredere și intimitate în cuplu: relații care te cresc vs. relații care te consumă, cele 4 fundamente și auto-evaluarea interactivă Oglinda Relației." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://inteligenta-relatiilor.vercel.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://inteligenta-relatiilor.vercel.app/" />
+  <meta property="og:title" content="Inteligența Relațiilor — Dinamica Conexiunilor Mature" />
+  <meta property="og:description" content="Prietenia, încrederea și intimitatea reală. Cum construim relații care ne ridică pe amândoi, fără jocuri de putere și fără epuizare tăcută." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-top: #130C22;
+      --bg-mid: #1C122B;
+      --bg-bot: #0B0814;
+      --ink: #ECEAF2;
+      --ink-body: #D5D1E0;
+      --ink-muted: #A7A1B8;
+      --em-1: #A7F3D0;
+      --em-2: #6EE7B7;
+      --em-3: #34D399;
+      --cyan: #67E8F9;
+      --pink: #F9A8D4;
+      --amber: #FCD34D;
+      --rose: #FDA4AF;
+      --border: rgba(52, 211, 153, 0.18);
+      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 48%, var(--bg-bot) 100%);
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    ::selection { background: #10B981; color: #090612; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; background: none; border: none; color: inherit; }
+
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    .wrap-md { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(13, 9, 23, 0.86);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--em-2);
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 26px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+    .nav-links a:hover { color: var(--em-2); }
+    .menu-btn {
+      width: 40px; height: 40px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--em-1);
+    }
+    .mobile-menu {
+      display: none;
+      background: #100B1C;
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px 20px;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block;
+      padding: 10px 0;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-body);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .mobile-menu a:last-child { border-bottom: none; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 88px 0 76px;
+      overflow: hidden;
+    }
+    .hero-glow {
+      position: absolute;
+      top: -40px;
+      right: 18%;
+      width: 420px; height: 420px;
+      border-radius: 50%;
+      background: rgba(16, 185, 129, 0.16);
+      filter: blur(110px);
+      pointer-events: none;
+    }
+    .kicker {
+      display: block;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--em-2);
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-weight: 800;
+      font-size: clamp(40px, 6.5vw, 72px);
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      margin: 0 0 26px;
+      background: linear-gradient(90deg, #A7F3D0 0%, #BBF7D0 50%, #D9F99D 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-lead {
+      font-size: clamp(18px, 2.3vw, 23px);
+      color: rgba(209, 250, 229, 0.9);
+      max-width: 680px;
+      margin: 0 0 32px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.34);
+      color: var(--em-1);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    /* Sections */
+    .sec { padding: 68px 0; border-top: 1px solid var(--border); }
+    .sec h2 {
+      font-weight: 700;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.15;
+      color: var(--em-1);
+      margin: 0 0 20px;
+    }
+
+    /* Venn */
+    .venn-grid { display: grid; grid-template-columns: 1fr; gap: 44px; align-items: center; }
+    .venn-box {
+      padding: 24px;
+      border-radius: 14px;
+      border: 1px solid rgba(52, 211, 153, 0.22);
+      background: rgba(255,255,255,0.02);
+    }
+    .venn-list { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-direction: column; gap: 12px; }
+    .venn-list li { display: flex; gap: 12px; color: var(--ink-body); }
+    .venn-list strong { color: #fff; }
+
+    /* Compare */
+    .compare-grid { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: 26px; }
+    .card-up {
+      padding: 26px;
+      border-radius: 12px;
+      border: 1px solid rgba(52, 211, 153, 0.32);
+      background: rgba(16, 185, 129, 0.06);
+    }
+    .card-down {
+      padding: 26px;
+      border-radius: 12px;
+      border: 1px solid rgba(251, 113, 133, 0.28);
+      background: rgba(244, 63, 94, 0.05);
+    }
+    .card-up h3 { margin: 0 0 14px; font-size: 19px; color: var(--em-1); }
+    .card-down h3 { margin: 0 0 14px; font-size: 19px; color: var(--rose); }
+    .check-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px; color: #DDD9E6; }
+    .check-list li { display: flex; gap: 10px; }
+
+    /* Solitude callout */
+    .callout {
+      margin: 56px 0;
+      padding: 28px 30px;
+      border-left: 4px solid rgba(34, 211, 238, 0.72);
+      background: rgba(6, 182, 212, 0.06);
+      border-radius: 0 12px 12px 0;
+    }
+    .callout h2 { color: #A5F3FC; font-size: clamp(24px, 3.2vw, 32px); margin-bottom: 14px; }
+    .callout p { margin: 0 0 14px; color: #D8D4E2; }
+    .callout p:last-child { margin-bottom: 0; }
+
+    /* 4 Foundations */
+    .found-grid { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 24px; }
+    .found-card {
+      padding: 26px;
+      border-radius: 12px;
+      border: 1px solid rgba(52, 211, 153, 0.22);
+      background: rgba(16, 185, 129, 0.05);
+      transition: border-color 0.2s;
+    }
+    .found-card:hover { border-color: rgba(52, 211, 153, 0.48); }
+    .found-card h3 {
+      margin: 0 0 10px;
+      font-family: var(--mono);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      color: var(--em-2);
+    }
+    .found-card p { margin: 0; color: var(--ink-body); font-size: 15.5px; }
+
+    /* Interactive Mirror */
+    .mirror {
+      margin-top: 56px;
+      padding: 34px;
+      border-radius: 14px;
+      border: 1px solid rgba(52, 211, 153, 0.32);
+      background: #120E20;
+    }
+    .mirror h2 { color: #fff; font-size: clamp(24px, 3.5vw, 32px); margin-bottom: 8px; }
+    .mirror-sub { color: #C8C3D6; margin: 0 0 24px; }
+    .q-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+    .q-btn {
+      width: 100%;
+      text-align: left;
+      padding: 16px 18px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.15);
+      background: rgba(255,255,255,0.02);
+      color: var(--ink-body);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15.5px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .q-btn:hover { border-color: rgba(52, 211, 153, 0.38); }
+    .q-btn.on { border-color: rgba(52, 211, 153, 0.65); background: rgba(16, 185, 129, 0.14); color: #fff; }
+    .q-dot {
+      width: 22px; height: 22px;
+      flex-shrink: 0;
+      border-radius: 999px;
+      border: 1.5px solid #8E89A0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+    .q-btn.on .q-dot { background: #10B981; border-color: #10B981; color: #0B0814; }
+    .verdict-box {
+      padding: 20px 22px;
+      border-radius: 10px;
+      background: rgba(0,0,0,0.35);
+      border: 1px solid rgba(52, 211, 153, 0.22);
+    }
+    .verdict-score {
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--em-2);
+      margin-bottom: 6px;
+    }
+    .verdict-box p { margin: 0; color: var(--ink); font-size: 15.5px; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 56px 0;
+      text-align: center;
+    }
+    .sibling-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 24px; }
+    .chip {
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      font-family: var(--mono);
+      font-size: 11.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--em-1);
+      transition: background 0.2s;
+    }
+    .chip:hover { background: rgba(16, 185, 129, 0.16); }
+    .footer-meta {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #8E89A0;
+    }
+    .footer-meta a { color: var(--em-2); margin-left: 14px; }
+
+    @media (min-width: 768px) {
+      .venn-grid { grid-template-columns: 1fr 1fr; }
+      .compare-grid { grid-template-columns: 1fr 1fr; }
+      .found-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 900px) {
+      .nav-links { display: inline-flex; }
+      .menu-btn, .mobile-menu { display: none !important; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand">INTELIGENȚA RELAȚIILOR</a>
+      <nav class="nav-links" aria-label="Navigare">
+        <a href="#geometrie">Geometrie</a>
+        <a href="#comparatie">Creștere vs. Consum</a>
+        <a href="#fundamente">4 Fundamente</a>
+        <a href="#oglinda">Oglinda Relației</a>
+      </nav>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Meniu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#geometrie">Geometria Conexiunilor</a>
+      <a href="#comparatie">Creștere vs. Consum</a>
+      <a href="#fundamente">Cele 4 Fundamente</a>
+      <a href="#oglinda">Oglinda Relației</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap-md" style="position:relative;z-index:2;">
+        <span class="kicker">Relații &amp; Conexiuni Mature</span>
+        <h1>Inteligența Relațiilor</h1>
+        <p class="hero-lead">
+          Prietenia, încrederea și intimitatea reală. Cum construim relații care ne ridică pe amândoi, fără jocuri de putere și fără epuizare tăcută.
+        </p>
+        <div class="pills">
+          <span class="pill">8 min lectură</span>
+          <span class="pill">Alianță în cuplu</span>
+          <span class="pill">Auto-evaluare inclusă</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="geometrie" class="sec">
+      <div class="wrap venn-grid">
+        <div class="venn-box">
+          <svg viewBox="0 0 400 290" style="width:100%;height:auto;display:block" role="img" aria-label="Diagramă Venn: Prietenie, Încredere și Intimitate formează Alianța">
+            <defs>
+              <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#22c55e" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#10b981" stop-opacity="0.38" />
+              </linearGradient>
+              <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#10b981" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.38" />
+              </linearGradient>
+              <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ec4899" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#a855f7" stop-opacity="0.38" />
+              </linearGradient>
+            </defs>
+            <circle cx="135" cy="168" r="72" fill="url(#g1)" stroke="#34d399" stroke-width="2" />
+            <circle cx="265" cy="168" r="72" fill="url(#g2)" stroke="#22d3ee" stroke-width="2" />
+            <circle cx="200" cy="96" r="72" fill="url(#g3)" stroke="#f472b6" stroke-width="2" />
+
+            <text x="122" y="196" font-size="12" fill="#6ee7b7" text-anchor="middle" font-weight="bold">PRIETENIE</text>
+            <text x="278" y="196" font-size="12" fill="#67e8f9" text-anchor="middle" font-weight="bold">ÎNCREDERE</text>
+            <text x="200" y="64" font-size="12" fill="#f9a8d4" text-anchor="middle" font-weight="bold">INTIMITATE</text>
+
+            <circle cx="200" cy="144" r="36" fill="#0D0917" fill-opacity="0.65" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5,3" />
+            <text x="200" y="149" font-size="13" fill="#fcd34d" text-anchor="middle" font-weight="bold">ALIANȚĂ</text>
+          </svg>
+        </div>
+
+        <div>
+          <h2>Geometria Conexiunilor</h2>
+          <p style="color:var(--ink-body);margin:0;">
+            O relație durabilă nu se sprijină doar pe chimia de început. Ea stă pe suprapunerea a trei elemente concrete: prietenie, încredere și intimitate. Când toate trei sunt prezente, apare <strong style="color:var(--amber);">alianța</strong> — legătura care rezistă și în zilele senine, și în furtună.
+          </p>
+          <ul class="venn-list">
+            <li><span style="color:#34d399;font-weight:700;">→</span><span><strong>Prietenie:</strong> bucuria reală de a fi împreună, umor, dialog firesc și ușurință.</span></li>
+            <li><span style="color:#67e8f9;font-weight:700;">→</span><span><strong>Încredere:</strong> loialitate, cuvânt ținut, respect și sprijin fără reproșuri ascunse.</span></li>
+            <li><span style="color:#f9a8d4;font-weight:700;">→</span><span><strong>Intimitate:</strong> deschidere emoțională, atracție vie și siguranță reciprocă.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparatie" class="sec">
+      <div class="wrap-md">
+        <h2>Relații care te cresc vs. Relații care te consumă</h2>
+        <p style="color:var(--ink-body);margin:0;">
+          Relațiile apropiate sunt oglinzi fidele. Când o legătură te împinge constant spre tensiune, suspiciune și pierderea respectului de sine, este un semnal limpede pe care nu îl poți ignora la nesfârșit. O relație sănătoasă îți provoacă maturitatea fără să îți strivească liniștea.
+        </p>
+
+        <div class="compare-grid">
+          <div class="card-up">
+            <h3>O relație care te ridică</h3>
+            <ul class="check-list">
+              <li><span style="color:#34d399;">✓</span><span>Te ajută să fii mai întreg și mai lucid, nu mai mic.</span></li>
+              <li><span style="color:#34d399;">✓</span><span>Îți vede efortul și îți respectă demnitatea chiar și în dezacord.</span></li>
+              <li><span style="color:#34d399;">✓</span><span>Îți aduce claritate în minte, nu confuzie permanentă.</span></li>
+              <li><span style="color:#34d399;">✓</span><span>Vorbește direct și ascultă cu adevărat.</span></li>
+            </ul>
+          </div>
+
+          <div class="card-down">
+            <h3>O relație care te epuizează</h3>
+            <ul class="check-list">
+              <li><span style="color:#fb7185;">×</span><span>Te ține în defensivă, atent la fiecare cuvânt ca să nu declanșezi un reproș.</span></li>
+              <li><span style="color:#fb7185;">×</span><span>Folosește tăcerea, ironia sau comparația ca instrumente de control.</span></li>
+              <li><span style="color:#fb7185;">×</span><span>Cere totul de la tine, dar tratează nevoile tale cu indiferență.</span></li>
+              <li><span style="color:#fb7185;">×</span><span>Transformă fiecare problemă într-o luptă de orgolii.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <h2>Singurătatea vs. Solitudinea</h2>
+          <p>
+            Solitudinea este o alegere sănătoasă: spațiul liniștit în care îți aduni gândurile, îți recapeți energia și îți verifici busola interioară.
+          </p>
+          <p>
+            Singurătatea cronică — senzația de gol și de deconectare chiar lângă omul cu care îți împarți casa — este semnul clar că în relație lipsește adevărul spus și ascultat de ambele părți.
+          </p>
+        </div>
+
+        <div id="fundamente">
+          <h2>Cele 4 Fundamente ale unei Legături Mature</h2>
+          <div class="found-grid">
+            <article class="found-card">
+              <h3>01 · AUTENTICITATE</h3>
+              <p>Să lași jos masca performanței perfecte și să fii prezent așa cum ești. Relația reală nu are nevoie de un rol impecabil, ci de doi oameni care nu își ascund adevărul.</p>
+            </article>
+            <article class="found-card">
+              <h3>02 · VULNERABILITATE ASUMATĂ</h3>
+              <p>Curajul de a spune simplu «mă doare», «am greșit» sau «am nevoie de sprijin». Sinceritatea deschide legătura, iar caracterul ferm o ține în picioare.</p>
+            </article>
+            <article class="found-card">
+              <h3>03 · ASCULTARE REALĂ</h3>
+              <p>Să asculți ca să înțelegi, nu ca să pregătești contraargumentul. Când celălalt se simte auzit fără judecată, jumătate din zidul defensiv dispare de la sine.</p>
+            </article>
+            <article class="found-card">
+              <h3>04 · CONSECVENȚĂ</h3>
+              <p>Prezență constantă în zilele obișnuite, nu doar gesturi mari o dată pe an. Încrederea nu crește din intensitate de moment, ci din coerență repetată.</p>
+            </article>
+          </div>
+        </div>
+
+        <div id="oglinda" class="mirror">
+          <span class="kicker" style="margin-bottom:8px;">Auto-evaluare rapidă</span>
+          <h2>Oglinda Relației Tale</h2>
+          <p class="mirror-sub">Bifează ce este adevărat astăzi, fără să înfrumusețezi realitatea:</p>
+          <div class="q-list" id="q-list"></div>
+          <div class="verdict-box">
+            <div class="verdict-score" id="v-score">Scor: 0 / 4</div>
+            <p id="v-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap-md">
+      <div class="sibling-row">
+        <a href="https://spatiul-deschis.vercel.app/" class="chip">Spațiul Deschis →</a>
+        <a href="https://barbatul-ancora.vercel.app/" class="chip">The Anchor →</a>
+        <a href="https://the-true-man.vercel.app/" class="chip">The True Man →</a>
+        <a href="https://codul-virtus.vercel.app/" class="chip">Virtus Protocol →</a>
+      </div>
+      <div class="footer-meta">
+        <span>© 2026 Inteligența Relațiilor</span>
+        <a href="#top">↑ Înapoi sus</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const ITEMS = [
+      { id: "calm", text: "Când ajungi acasă lângă celălalt, corpul tău se relaxează — nu intră în gardă." },
+      { id: "truth", text: "Poți spune un adevăr incomod fără teamă că vei fi ironizat, pedepsit cu tăcere sau umilit." },
+      { id: "effort", text: "Efortul fiecăruia este văzut și recunoscut, nu trecut cu vederea ca o obligație invizibilă." },
+      { id: "repair", text: "După o neînțelegere, amândoi căutați repararea legăturii, nu câștigarea disputei." }
+    ];
+    const checked = {};
+
+    function render() {
+      const score = ITEMS.filter(x => checked[x.id]).length;
+      document.getElementById("v-score").textContent = `Scor: ${score} / ${ITEMS.length}`;
+      document.getElementById("v-text").textContent =
+        score === 0
+          ? "Bifează afirmațiile adevărate pentru relația ta ca să vezi o oglindă scurtă."
+          : score <= 2
+            ? "Există semne clare de tensiune sau defensivă. Merită o conversație onestă, calmă și directă despre respect și granițe înainte ca distanța să devină obișnuință."
+            : score === 3
+              ? "Fundația este bună, dar un punct rămas nevorbit poate consuma energie în tăcere. Clarificați împreună exact acel aspect."
+              : "Ai o alianță rară: siguranță, respect și capacitate reală de reparare. Protejați acest climat în fiecare zi.";
+
+      const list = document.getElementById("q-list");
+      list.innerHTML = ITEMS.map(item => {
+        const on = !!checked[item.id];
+        return `
+          <button type="button" class="q-btn ${on ? "on" : ""}" data-id="${item.id}" aria-pressed="${on}">
+            <span class="q-dot" aria-hidden="true">${on ? "✓" : ""}</span>
+            <span>${item.text}</span>
+          </button>
+        `;
+      }).join("");
+      list.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+        checked[b.dataset.id] = !checked[b.dataset.id];
+        render();
+      }));
+    }
+
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    menuBtn.addEventListener("click", () => {
+      const open = mobileMenu.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", open);
+    });
+    mobileMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      mobileMenu.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }));
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") { mobileMenu.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); }
+    });
+
+    render();
+  </script>
+</body>
+</html>
